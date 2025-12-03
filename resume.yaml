@@ -1,0 +1,95 @@
+name: Steven Muchmore
+title: Quant Developer | Full Stack Developer | Data Analyst
+email: steven@system8.cc
+phone: "717-808-9636"
+location: "263 Crane Pt S, Jupiter, FL 33458"
+
+summary: |
+  Efficient and solution-driven quant developer with over 15 years of experience leading the design, development, and deployment of robust trading platforms, backtesting frameworks, and risk management systems. Proven track record of innovation, automation, and cross-functional collaboration in high-stakes financial environments.
+
+keyAchievement: |
+  Developed a firm-wide risk platform that enabled real-time oversight and crisis response during the 2020 market crash.
+
+education:
+  - degree: "Master of Science (M.S.) in Computer Science"
+    school: "Temple University"
+    location: "Philadelphia, PA"
+    graduation: "2008"
+  - degree: "Bachelor of Science (B.S.) in Mathematics"
+    school: "Millersville University"
+    location: "Millersville, PA"
+    graduation: "2005"
+    notes: "Minor in Computer Science"
+
+experience:
+  - position: "Quant Developer"
+    company: "Summer Road, LLC"
+    location: "Jupiter, FL"
+    startDate: "2016"
+    endDate: "Present"
+    description: |
+      Led the development and evolution of a proprietary trading and risk management platform, combining deep expertise in Python, Julia, and C++ to support quant research, strategy backtesting, and firm-wide risk oversight. Spearheaded the transition from Julia and C++ to a fully Python-based codebase to improve accessibility and maintainability across quant and operations teams.
+    highlights:
+      - Built modular backtesting frameworks and trade signal systems; supported limited live trading
+      - Partnered with researchers to prototype and refine alpha models
+      - Developed a Plotly Dash app to visualize strategy signals, macro indicators, volatility, and performance
+      - Automated daily margin, exposure, and position reconciliation across multiple asset classes
+      - Created firm-wide risk tools, pivotal during the 2020 COVID market crash
+      - Streamlined SEC 13F filings, tax lot reports, and realized P&L summaries
+      - Delivered custom reporting for traders and portfolio managers
+      - Co-developed a Bloomberg API library for Julia with one of the language's founders
+      - Designed a comprehensive risk analysis platform for crisis navigation
+
+  - position: "Software Developer"
+    company: "Susquehanna International Group (SIG)"
+    location: "Bala Cynwyd, PA"
+    startDate: "2008"
+    endDate: "2016"
+    description: |
+      Held progressively senior roles over a 7-year tenure, leading development of mission-critical market and reference data infrastructure for automated trading systems. Core responsibilities included market and data reference engineering, software development using C++ and Python, and strategic planning during the firm's bi-annual technology summit.
+    highlights:
+      - Engineered low-latency systems for ingesting global market data and serving it via RESTful APIs
+      - Built firm-wide libraries for data recording and real-time order book visualization
+      - Automated market statistics and reference data validation workflows
+      - Integrated C++ libraries with Python via Cython
+      - Mentored junior developers and contributed to strategic planning at bi-annual tech summits
+
+  - position: "Information Technology (IT) Associate"
+    company: "Crossworld"
+    location: "Bala Cynwyd, PA"
+    startDate: "2005"
+    endDate: "2008"
+    description: |
+      Served on a 3-person IT team providing help desk and systems administration for more than 500 global employees, supporting world-wide projects.
+    highlights:
+      - Provided desktop support and troubleshooting to all global network staff
+      - Oversaw/supported the migration to an externally hosted email system
+      - Provided technical support to all staff
+      - Developed Windows application to help administrators generate comprehensive, network-wide reporting
+
+skills:
+  - category: "Languages & Frameworks"
+    skillList:
+      - "Python (Pandas, Polars, NumPy, SQL Alchemy, Dash, Flask)"
+      - "Julia (Package development, Bloomberg API integration)"
+      - "C++ (STL, Boost, Template metaprogramming, UDP multicast, Order book libraries)"
+
+  - category: "Financial & Data Tools"
+    skillList:
+      - "Bloomberg (blpapi, BPipe)"
+      - "RESTful API development"
+      - "Market and financial data formats"
+
+  - category: "Core Competencies"
+    skillList:
+      - "Leadership"
+      - "Risk Analysis"
+      - "Team Management"
+      - "Strategic Analysis"
+      - "Process Optimization"
+      - "Financial Reporting Systems"
+      - "Financial Modeling"
+      - "Strategy evaluation"
+      - "Modular backtesting frameworks"
+      - "Trade signal generation"
+      - "Data ingestion and reconciliation"

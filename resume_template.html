@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ name }} - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.5;
+            color: #333;
+            background: white;
+        }
+
+        .container {
+            max-width: 8.5in;
+            height: 11in;
+            margin: 0 auto;
+            padding: 0.5in;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* Header Section */
+        .header {
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 0.5in;
+            margin-bottom: 0.4in;
+        }
+
+        .header-name {
+            font-size: 28px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 4px;
+        }
+
+        .header-title {
+            font-size: 14px;
+            color: #555;
+            font-weight: 500;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .header-contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 11px;
+            color: #666;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Section Headers */
+        .section {
+            margin-bottom: 0.35in;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #2c3e50;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 6px;
+            margin-bottom: 12px;
+        }
+
+        /* Summary Section */
+        .summary {
+            font-size: 11px;
+            line-height: 1.6;
+            margin-bottom: 8px;
+            color: #444;
+        }
+
+        .key-achievement {
+            font-size: 11px;
+            line-height: 1.5;
+            color: #555;
+            margin-top: 6px;
+            padding-left: 12px;
+            border-left: 3px solid #27ae60;
+        }
+
+        /* Experience Section */
+        .job {
+            margin-bottom: 0.25in;
+            page-break-inside: avoid;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 4px;
+        }
+
+        .job-position {
+            font-size: 12px;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+
+        .job-dates {
+            font-size: 11px;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .job-company {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: #555;
+            margin-bottom: 6px;
+        }
+
+        .job-description {
+            font-size: 11px;
+            line-height: 1.5;
+            color: #444;
+            margin-bottom: 6px;
+        }
+
+        .highlights {
+            font-size: 11px;
+            margin-left: 12px;
+            color: #555;
+        }
+
+        .highlights li {
+            margin-bottom: 4px;
+            list-style-position: inside;
+            line-height: 1.4;
+        }
+
+        /* Education Section */
+        .education-item {
+            margin-bottom: 0.15in;
+            page-break-inside: avoid;
+        }
+
+        .education-degree {
+            font-size: 12px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 4px;
+        }
+
+        .education-details {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: #666;
+        }
+
+        .education-school {
+            font-weight: 500;
+        }
+
+        .education-notes {
+            font-size: 10px;
+            color: #777;
+            margin-top: 2px;
+            font-style: italic;
+        }
+
+        /* Skills Section */
+        .skill-category {
+            margin-bottom: 0.12in;
+            page-break-inside: avoid;
+        }
+
+        .skill-category-title {
+            font-size: 11px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 4px;
+        }
+
+        .skill-items {
+            font-size: 11px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .skill-items li {
+            margin-bottom: 3px;
+            list-style-position: inside;
+            line-height: 1.4;
+        }
+
+        /* Page Break Handling */
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            .container {
+                max-width: 100%;
+                height: auto;
+                margin: 0;
+                padding: 0.5in;
+                box-shadow: none;
+            }
+        }
+
+        @page {
+            size: letter;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-name">{{ name }}</div>
+            <div class="header-title">{{ title }}</div>
+            <div class="header-contact">
+                <div class="contact-item">📧 {{ email }}</div>
+                <div class="contact-item">📱 {{ phone }}</div>
+                <div class="contact-item">📍 {{ location }}</div>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="section">
+            <div class="section-title">Professional Summary</div>
+            <div class="summary">{{ summary }}</div>
+            <div class="key-achievement">
+                <strong>Key Achievement:</strong> {{ keyAchievement }}
+            </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="section">
+            <div class="section-title">Professional Experience</div>
+            {% for job in experience %}
+            <div class="job">
+                <div class="job-header">
+                    <span class="job-position">{{ job.position }}</span>
+                    <span class="job-dates">{{ job.startDate }} - {{ job.endDate }}</span>
+                </div>
+                <div class="job-company">
+                    <span class="company-name"><strong>{{ job.company }}</strong></span>
+                    <span class="location">{{ job.location }}</span>
+                </div>
+                <div class="job-description">{{ job.description }}</div>
+                <ul class="highlights">
+                    {% for highlight in job.highlights %}
+                    <li>{{ highlight }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Education -->
+        <div class="section">
+            <div class="section-title">Education</div>
+            {% for edu in education %}
+            <div class="education-item">
+                <div class="education-degree">{{ edu.degree }}</div>
+                <div class="education-details">
+                    <span class="education-school">{{ edu.school }}</span>
+                    <span>{{ edu.location }} • {{ edu.graduation }}</span>
+                </div>
+                {% if edu.notes %}
+                <div class="education-notes">{{ edu.notes }}</div>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Skills -->
+        <div class="section">
+            <div class="section-title">Skills & Expertise</div>
+            {% for skillGroup in skills %}
+            <div class="skill-category">
+                <div class="skill-category-title">{{ skillGroup.category }}</div>
+                <ul class="skill-items">
+                    {% for skill in skillGroup.skillList %}
+                    <li>{{ skill }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+</html>
